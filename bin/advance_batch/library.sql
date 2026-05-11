@@ -1,10 +1,18 @@
 CREATE DATABASE library;
 USE library;
+CREATE TABLE staff(
+    staff_id INT PRIMARY KEY,
+    name VARCHAR(50)
+);
+INSERT INTO staff VALUES
+(1001, 'Admin'),
+(1002, 'Librarian');
 
 CREATE TABLE students (
   student_id INT PRIMARY KEY,
   name VARCHAR(50)
 );
+
 
 INSERT INTO students VALUES
 (1, 'Sumit'),
