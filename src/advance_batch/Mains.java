@@ -1,139 +1,48 @@
-
 package advance_batch;
 
 import java.util.Scanner;
-
-import advance_batch.Account;
 
 public class Mains {
 
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
-       AddStudent as = new AddStudent();
-        AddBook ab = new AddBook();
-      IssueBook issue = new IssueBook();
-     ReturnBook ret = new ReturnBook();
-      RenewBook renew = new RenewBook();
-    Account acc = new Account();
-        ViewTransactions vt = new ViewTransactions();
-     System.out.print("Enter Student ID: ");
-        int studentId = sc.nextInt();
-        
-        while (true) {
 
-        System.out.println("\n=================================================");
-        System.out.println("         LIBRARY MANAGEMENT SYSTEM");
-        System.out.println("=================================================");
+        while(true) {
 
-        System.out.println(" Student ID : " + studentId);
+            System.out.println("\n===== LIBRARY SYSTEM =====");
 
-        System.out.println("-------------------------------------------------");
-        System.out.println(" 1. Add Student");
-        System.out.println(" 2. Add Book");
-        System.out.println(" 3. Issue Book");
-        System.out.println(" 4. Return Book");
-        System.out.println(" 5. Renew Book");
-        System.out.println(" 6. My Account");
-        System.out.println(" 7. View Transactions");
-        System.out.println(" 8. Exit");
-        System.out.println("-------------------------------------------------");
+            System.out.println("1. Staff Menu");
+            System.out.println("2. Student Menu");
+            System.out.println("3. Exit");
 
-        System.out.print(" Enter Your Choice : ");
+            System.out.print("Enter Choice: ");
 
-        int ch = sc.nextInt();
+            int choice = sc.nextInt();
 
-        switch (ch) {
+            switch(choice) {
 
-        case 1:
+            case 1:
 
-            System.out.println("\n========== ADD STUDENT ==========");
+                StaffMenu.staffPanel();
 
-            System.out.print("Enter Student ID : ");
-            int sid = sc.nextInt();
+                break;
 
-            sc.nextLine();
+            case 2:
 
-            System.out.print("Enter Student Name : ");
-            String name = sc.nextLine();
+                StudentMenu.studentPanel();
 
-            as.addStudent(sid, name);
+                break;
 
-            break;
+            case 3:
 
-        case 2:
+                System.out.println("Thank You");
 
-            System.out.println("\n========== ADD BOOK ==========");
+                System.exit(0);
 
-            System.out.print("Enter Book ID : ");
-            int bid = sc.nextInt();
+            default:
 
-            sc.nextLine();
-
-            System.out.print("Enter Book Title : ");
-            String title = sc.nextLine();
-
-            ab.addBook(bid, title);
-
-            break;
-
-        case 3:
-
-            System.out.println("\n========== ISSUE BOOK ==========");
-
-            System.out.print("Enter Book ID : ");
-
-            issue.issueBook(studentId, sc.nextInt());
-
-            break;
-
-        case 4:
-
-            System.out.println("\n========== RETURN BOOK ==========");
-
-            System.out.print("Enter Book ID : ");
-
-            ret.returnBook(studentId, sc.nextInt());
-
-            break;
-
-        case 5:
-
-            System.out.println("\n========== RENEW BOOK ==========");
-
-            System.out.print("Enter Book ID : ");
-
-            renew.renewBook(studentId, sc.nextInt());
-
-            break;
-
-        case 6:
-
-            System.out.println("\n========== ACCOUNT DETAILS ==========");
-
-            acc.showAccount(studentId);
-
-            break;
-
-        case 7:
-
-            System.out.println("\n========== TRANSACTIONS ==========");
-
-            vt.showAll();
-
-            break;
-
-        case 8:
-
-            System.out.println("\n====================================");
-            System.out.println("   THANK YOU FOR USING LIBRARY");
-            System.out.println("====================================");
-
-            System.exit(0);
-
-        default:
-
-            System.out.println("\n Invalid Choice");
+                System.out.println("Invalid Choice");
             }
         }
     }
