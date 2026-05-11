@@ -25,7 +25,9 @@ public class RenewBook implements LibraryInterface{
             System.out.println(e);
     }
     }
+    public void addStudent(int a, String b) {}
 
+    public void addBook(int a, String b) {}
   public void issueBook(int a, int b){}
     public void returnBook(int a, int b){}
    public void showAccount(int a){}
