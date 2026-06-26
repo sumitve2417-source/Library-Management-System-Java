@@ -17,7 +17,7 @@ public class ReturnBook implements LibraryInterface {
 
       if(rows>0){
 
-          String q2 = "UPDATE books SET available=true WHERE book_id=?";
+          String q2 = "UPDATE Books SET available=true WHERE book_id=?";
            PreparedStatement ps2 = con.prepareStatement(q2);
             ps2.setInt(1, bookId);
            ps2.executeUpdate();
