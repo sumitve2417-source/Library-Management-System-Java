@@ -6,14 +6,14 @@ public class Mains {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+     Scanner sc = new Scanner(System.in);
 
         while(true) {
 
             System.out.println("\n===== LIBRARY SYSTEM =====");
 
-            System.out.println("1. Staff Menu");
-            System.out.println("2. Student Menu");
+       System.out.println("1. Staff Menu");
+          System.out.println("2. Student Menu");
             System.out.println("3. Exit");
 
             System.out.print("Enter Choice: ");
@@ -24,19 +24,19 @@ public class Mains {
 
             case 1:
 
-                StaffMenu.staffPanel();
+             StaffMenu.staffPanel();
 
                 break;
 
-            case 2:
+         case 2:
 
-                StudentMenu.studentPanel();
+           StudentMenu.studentPanel();
 
                 break;
 
-            case 3:
+      case 3:
 
-                System.out.println("Thank You");
+              System.out.println("Thank You");
 
                 System.exit(0);
 
